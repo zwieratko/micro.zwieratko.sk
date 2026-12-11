@@ -7,6 +7,22 @@
 	"items": [
 		
 			{
+				"id": "http://zwieratko.micro.blog/2026/12/11/adventn-kvov-maratn-de-etipia.html",
+				
+				"content_html": "<p>Adventný kávový maratón, deň 11/24: Etiópia Danse Mormora (Rýdze) ☕️❤️🖖</p>\n",
+				"content_text": "Adventný kávový maratón, deň 11/24: Etiópia Danse Mormora (Rýdze) ☕️❤️🖖\n",
+				"date_published": "2026-12-11T06:45:33+01:00",
+				"url": "https://micro.zwieratko.sk/2026/12/11/adventn-kvov-maratn-de-etipia.html"
+			},
+			{
+				"id": "http://zwieratko.micro.blog/2026/12/10/adventn-kvov-maratn-de-rdze.html",
+				
+				"content_html": "<p>Adventný kávový maratón, deň 10/24: Rýdze kilečko (Rýdze) ☕️❤️🖖</p>\n",
+				"content_text": "Adventný kávový maratón, deň 10/24: Rýdze kilečko (Rýdze) ☕️❤️🖖\n",
+				"date_published": "2026-12-10T08:15:50+01:00",
+				"url": "https://micro.zwieratko.sk/2026/12/10/adventn-kvov-maratn-de-rdze.html"
+			},
+			{
 				"id": "http://zwieratko.micro.blog/2026/12/09/zveziem-sa-na-vlne-pqc.html",
 				
 				"content_html": "<p>Zveziem sa na vlne PQC a aj ja pridám svoj kamienok do mozaiky. 🤣 <a href=\"https://zwieratko.sk/poznamky/2026/12/caddy-a-nastavenie-pqc-pre-tls/\">Caddy a nastavenie PQC pre TLS</a> — ako sprísniť konfiguráciu vynútením TLS 1.3, postkvantovej výmeny kľúčov (X25519MLKEM768), vyradením 256-bitových kriviek a prechodom na certifikáty P-384 v celom reťazci. 🔐🖖</p>\n",
